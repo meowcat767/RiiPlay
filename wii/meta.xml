@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>RiiPlay</name>
+  <coder>meowcat767, RiiPlay contributors</coder>
+  <version>0.1.0</version>
+  <release_date>20261210000000</release_date>
+  <short_description>Online multiplayer framework for Wii</short_description>
+  <long_description>RiiPlay is an experimental online multiplayer framework for the original Nintendo Wii.</long_description>
+  <ahb_access/>
+</app>

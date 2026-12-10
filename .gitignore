@@ -1,0 +1,11 @@
+build/
+*.elf
+*.dol
+*.map
+*.o
+*.d
+*.a
+*.mod
+.DS_Store
+Thumbs.db
+/.vs
