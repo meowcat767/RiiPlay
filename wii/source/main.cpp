@@ -45,26 +45,7 @@ namespace
 
     void drawScreen()
     {
-        std::printf("\x1b[2J");
-        std::printf("\x1b[1;1H");
-        std::printf("========================================\n");
-        std::printf("              RiiPlay                   \n");
-        std::printf("========================================\n\n");
 
-        std::printf("Wii online multiplayer framework\n");
-        std::printf("Build: bootstrap / 0.1.0\n\n");
-
-        std::printf("SYSTEM STATUS\n");
-        std::printf("  Video:       initialised\n");
-        std::printf("  Controller:  initialised\n");
-        std::printf("  Network:     not initialised\n");
-        std::printf("  Runtime:     not loaded\n\n");
-
-        std::printf("CONTROLS\n");
-        std::printf("  HOME  - Exit to Homebrew Channel\n\n");
-
-        std::printf("Next milestone: Wii network initialisation\n");
-        std::printf("========================================\n");
     }
 }
 
